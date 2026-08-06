@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e1e2e"/>
+      <stop offset="100%" style="stop-color:#181825"/>
+    </linearGradient>
+    <linearGradient id="blue-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#89b4fa"/>
+      <stop offset="100%" style="stop-color:#74c7ec"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="200" height="200" rx="36" fill="url(#bg-grad)"/>
+
+  <rect x="28" y="38" width="88" height="112" rx="10" fill="#313244" stroke="#45475a" stroke-width="1.5"/>
+  <rect x="36" y="52" width="72" height="8" rx="4" fill="#45475a"/>
+  <rect x="36" y="66" width="60" height="6" rx="3" fill="#45475a" opacity="0.6"/>
+  <rect x="36" y="78" width="50" height="6" rx="3" fill="#45475a" opacity="0.4"/>
+
+  <path d="M90 94 L130 94 L130 86 L148 100 L130 114 L130 106 L90 106 Z"
+        fill="url(#blue-grad)" rx="4"/>
+
+  <rect x="84" y="60" width="88" height="112" rx="10" fill="#313244" stroke="#89b4fa" stroke-width="1.5"/>
+  <rect x="92" y="74" width="72" height="8" rx="4" fill="#89b4fa" opacity="0.6"/>
+  <rect x="92" y="88" width="60" height="6" rx="3" fill="#89b4fa" opacity="0.4"/>
+  <rect x="92" y="100" width="50" height="6" rx="3" fill="#89b4fa" opacity="0.3"/>
+
+  <rect x="92" y="115" width="72" height="40" rx="6" fill="#1e1e2e"/>
+  <text x="128" y="141" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif"
+        font-size="16" font-weight="800" fill="#89b4fa" text-anchor="middle" letter-spacing="1">WEBP</text>
+
+  <circle cx="162" cy="54" r="14" fill="#a6e3a1"/>
+  <path d="M155 54 L160 59 L169 49" stroke="#1e1e2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

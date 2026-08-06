@@ -1,0 +1,19 @@
+{
+  "name": "webp-forge",
+  "version": "1.0.0",
+  "description": "Motor de conversão de imagens para WebP usando Sharp",
+  "main": "converter/converter.js",
+  "type": "module",
+  "scripts": {
+    "convert": "node converter/converter.js"
+  },
+  "dependencies": {
+    "sharp": "^0.33.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "allowScripts": {
+    "sharp@0.33.5": true
+  }
+}
